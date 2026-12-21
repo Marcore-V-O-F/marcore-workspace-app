@@ -1,29 +1,29 @@
 {
-  "version": "0.1.31",
+  "version": "0.1.32",
   "platforms": {
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEc2VE1NM3F6ZlcxaHFsVzlLVGkvem5pZlVVbUpMSnV0aFVkWitBaEVURHBGa3VpTDYvQVZyck1oSXVJZmt3ODBha2Nxb2pURVorN3pKYUpuL09INXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg2MjE1CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMzEKZzFhSU1ydDh6cFhyV2lrcXpxL1NCOHoza0c3TThaOEpuN2ErMU0vSTM2ZVA3NWNXcE9kWFowVmJsWlVOVHpQWTFZVDh2djFTZ25MdnZESTZRYnl2Qnc9PQo=",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace_0.1.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaERVbHRucENGUTA2bm9rMCtFYXM0QnhtaUFYNm1QeENOVnpVS2hXNXJSWWRxSnl2eG8xck5JUnlIRGRJZFdHMGhiLzE5eC9UNFJldW9DVXkzRHFiS3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNDY2CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMzIKQy9WSVkxTzBEb1ZGQXltaDBSYzk3ZkMwZjZpUXl3aUFMa0ZtbHNpbDZRQnBhVElwMGJQZ2lBdFhrWjBJaS9mOENOdmNqcitLY05RdWppOWdzeTB6QVE9PQo=",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace_0.1.32_x64-setup.exe"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEc2VE1NM3F6ZlcxaHFsVzlLVGkvem5pZlVVbUpMSnV0aFVkWitBaEVURHBGa3VpTDYvQVZyck1oSXVJZmt3ODBha2Nxb2pURVorN3pKYUpuL09INXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg2MjE1CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMzEKZzFhSU1ydDh6cFhyV2lrcXpxL1NCOHoza0c3TThaOEpuN2ErMU0vSTM2ZVA3NWNXcE9kWFowVmJsWlVOVHpQWTFZVDh2djFTZ25MdnZESTZRYnl2Qnc9PQo=",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace_0.1.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaERVbHRucENGUTA2bm9rMCtFYXM0QnhtaUFYNm1QeENOVnpVS2hXNXJSWWRxSnl2eG8xck5JUnlIRGRJZFdHMGhiLzE5eC9UNFJldW9DVXkzRHFiS3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyNDY2CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMzIKQy9WSVkxTzBEb1ZGQXltaDBSYzk3ZkMwZjZpUXl3aUFMa0ZtbHNpbDZRQnBhVElwMGJQZ2lBdFhrWjBJaS9mOENOdmNqcitLY05RdWppOWdzeTB6QVE9PQo=",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace_0.1.32_x64-setup.exe"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEZvWXFqcCtsOVY2S0F3QTEwWmJHWmVlRkJXUG9ROE5SY1ZTblhSNm43RTU2aG52dTBkUGpMSEFBVFV4RUU2bGorSDJrdzZpMys2NUJhMTVtNTh3RUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg1NjAxCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zMQp1N3g3bzFjZEVuVjRxTkZnWExuT0JhWTJvU0U2VGF5VjkxRDZQQ29NYll0cURuNEhGOXJHdFpsQWVMcTA3YVNyaW91cTdiU1V2R0Q0MmNCaXpIbUdCdz09Cg==",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace_0.1.31_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEhZVzNvYUhBZzZuT0RMZ0Q2bTYyLythRHNGM0kxNmZ1dU4rRHZJQm9VVit0L2RiY3dwTyt1cUk5b01ZUGRmRFI3VFNFMmhsc0t6TzdwK2tBNmVKM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUxODgxCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zMgpnc0dIS3lKQTBraTJ6N3ErQldxRXBxV2VDc2ZGTDZGNVhqTjFaalRVZ2s0b0RwaWtKNS9UZUtRUzBtQUtsVGI0aGlqdElYK3B1R0Y2YXYrMm1kNTdDZz09Cg==",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace_0.1.32_aarch64.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEZvWXFqcCtsOVY2S0F3QTEwWmJHWmVlRkJXUG9ROE5SY1ZTblhSNm43RTU2aG52dTBkUGpMSEFBVFV4RUU2bGorSDJrdzZpMys2NUJhMTVtNTh3RUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg1NjAxCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zMQp1N3g3bzFjZEVuVjRxTkZnWExuT0JhWTJvU0U2VGF5VjkxRDZQQ29NYll0cURuNEhGOXJHdFpsQWVMcTA3YVNyaW91cTdiU1V2R0Q0MmNCaXpIbUdCdz09Cg==",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace_0.1.31_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEhZVzNvYUhBZzZuT0RMZ0Q2bTYyLythRHNGM0kxNmZ1dU4rRHZJQm9VVit0L2RiY3dwTyt1cUk5b01ZUGRmRFI3VFNFMmhsc0t6TzdwK2tBNmVKM2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUxODgxCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UuYXBwLnRhci5negl2ZXJzaW9uOjAuMS4zMgpnc0dIS3lKQTBraTJ6N3ErQldxRXBxV2VDc2ZGTDZGNVhqTjFaalRVZ2s0b0RwaWtKNS9UZUtRUzBtQUtsVGI0aGlqdElYK3B1R0Y2YXYrMm1kNTdDZz09Cg==",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace_0.1.32_aarch64.app.tar.gz"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEtKamFPRDRDdjZDU0RFZ0UrZnJzaUs4L0dmNXBnZ25MZjRld0ptODNMVmIvQktpVGRYWE1ydWI4Um9RcUE0RFhsWEtPOHViZW5zZFM3RlJsQnFLZ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg1NjMzCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMxX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4zMQo1dVVQazQ2cTVXNm9nTyswTzdDdjljUmxleElyci9rSkVEWUZVUm51KzJUMWMvdWJvek0wVzkzUTNFWjkxT0duUFpyVUwvZ2krdUR6SkJ6ZkZUSVZCUT09Cg==",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace_0.1.31_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaE1wMU50Mjc0aWdVcExxUy9nUHpveFFxVGJFNWFKbGxvOTFyeklOd0JSc3Z0ZG5mZFRNNkNQVHBHVVh5WEQ2c3VRL0JOaUw5bVpJTlpSdmlFTk5xSWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUxOTc5CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2VfMC4xLjMyX2FtZDY0LmRlYgl2ZXJzaW9uOjAuMS4zMgpralZKckVvY1hnRWtVTWUxRHJoZ1RnYnVwR1l5U1hybzhPeTRyQU9VaERZVEpoVUtuZ2tla0pOeEFNOGtCK2J4TWNNV1NidXR4SUFVMjZRZ3A4ekhDdz09Cg==",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace_0.1.32_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaFBQNjB2TlB4MkN6NHJEVmNuOWtYblJ4K2QzVGtJSFNIWmlLdGgzRjFNQmRocTc3MklOYXh2Qkh3Q2tEb2lMcDlMaUgxdlp0VzFuT3orUmFhYVRyaUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njg1NjM0CWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UtMC4xLjMxLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS4zMQpqZ09ZQjViSDIxRnpoU1FjYXVveWtPdzRuY3FmL3QxZGJoTFdIWjAyUFo2V0JGRkNKVGFqOFVQS3BUMnZiVlJNVXVZTXd5TjVWMnlIbmkvckNORUNCdz09Cg==",
-      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.31/Marcore-Workspace-0.1.31-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRREM1M3h6TmtzaEFkWnlIaEZmTDdEQ3hEYytQZ1dnR3FLYmFVTG9TVjgwenNZVURjQWVWWS8yQ0RHU0pNWmpLanUzK3poN05IcDUyUWJHYmxKRUIrZlh0MkNOT2V0OFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUxOTgwCWZpbGU6TWFyY29yZSBXb3Jrc3BhY2UtMC4xLjMyLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuMS4zMgpJclhIYVdlQ3U0Q0g4T3YwVlRmUmpQTlNQQkN5VmlFYm5qSktjOEltMVFxMlJwRTkzTkxBMGx1NmtyeE1TdHQzbWNrTHB1NUVDWVluNlBmZW5YOXpEUT09Cg==",
+      "url": "https://github.com/Marcore-V-O-F/marcore-workspace-app/releases/download/marcore-v0.1.32/Marcore-Workspace-0.1.32-1.x86_64.rpm"
     }
   }
 }
